@@ -4,7 +4,7 @@
   "package": "net.emeraude.betterexp.fabric.mixin",
   "compatibilityLevel": "${mixin_compat}",
   "mixins": [
-    "BuiltInRegistriesMixin"
+    "${registry_mixin}"
   ],
   "injectors": {
     "defaultRequire": 1
