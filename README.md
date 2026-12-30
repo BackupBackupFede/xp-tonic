@@ -1,5 +1,7 @@
 # XP Tonic — NeoForge + Fabric, MC 1.21.1 + 26.2 + 26.3 + 26.4
 
+[Download on Modrinth](https://modrinth.com/mod/xp-tonic) · [All projects](https://github.com/BackupBackupFede)
+
 Hostile mobs rarely drop a **Potion of XP Boost**. Drinking it multiplies by five every point of experience
 you gain — mobs, ores, furnaces, fishing, breeding. When it runs out, you go looking for another
 bottle.
@@ -141,3 +143,7 @@ names and asset paths. Renaming it after release would break existing worlds, so
 The build's cross-version invariants are documented in comments where they bite — `MATRIX` and
 the conditional Loom plugin id in `build.gradle` and `fabric/build.gradle`, and the registration
 window in `BuiltInRegistriesMixin`.
+
+---
+
+See also: [drained](https://github.com/BackupBackupFede/drained) · [clearness](https://github.com/BackupBackupFede/clearness) · [elite-enemies](https://github.com/BackupBackupFede/elite-enemies)
